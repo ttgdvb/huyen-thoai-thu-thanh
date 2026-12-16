@@ -1,0 +1,3376 @@
+{
+  "_comment": "Khai báo sprite đã có. Khóa là mã hình (tv01, tv01u = bản đột phá, q01, b01, m01...). Thiếu thì game dùng khối màu tạm.",
+  "backgrounds": {
+    "m1": "map/m1_bg.png",
+    "m1_duo": "map/m1_duo.png"
+  },
+  "buildings": {
+    "mine": "buildings/mine.png",
+    "barracks": "buildings/barracks.png",
+    "den": "buildings/den.png",
+    "tower": "buildings/tower.png"
+  },
+  "icons": {
+    "tv01": "icons/tv01.png",
+    "hl01": "icons/hl01.png",
+    "hl02": "icons/hl02.png",
+    "hl03": "icons/hl03.png",
+    "hl04": "icons/hl04.png",
+    "hl05": "icons/hl05.png",
+    "hl06": "icons/hl06.png",
+    "hl07": "icons/hl07.png",
+    "hl08": "icons/hl08.png",
+    "tv02": "icons/tv02.png",
+    "tv03": "icons/tv03.png",
+    "tv04": "icons/tv04.png",
+    "tv05": "icons/tv05.png",
+    "tv06": "icons/tv06.png",
+    "tv07": "icons/tv07.png",
+    "tv08": "icons/tv08.png",
+    "rt01": "icons/rt01.png",
+    "rt02": "icons/rt02.png",
+    "rt03": "icons/rt03.png",
+    "rt04": "icons/rt04.png",
+    "rt05": "icons/rt05.png",
+    "rt06": "icons/rt06.png",
+    "rt07": "icons/rt07.png",
+    "rt08": "icons/rt08.png",
+    "aa01": "icons/aa01.png",
+    "aa02": "icons/aa02.png",
+    "aa03": "icons/aa03.png",
+    "aa04": "icons/aa04.png",
+    "aa05": "icons/aa05.png",
+    "aa06": "icons/aa06.png",
+    "aa07": "icons/aa07.png",
+    "aa08": "icons/aa08.png",
+    "m02": "icons/m02.png",
+    "m05": "icons/m05.png",
+    "m07": "icons/m07.png",
+    "m08": "icons/m08.png",
+    "m09": "icons/m09.png",
+    "m10": "icons/m10.png",
+    "m11": "icons/m11.png",
+    "m12": "icons/m12.png",
+    "m01": "icons/m01.png",
+    "m03": "icons/m03.png",
+    "m04": "icons/m04.png",
+    "m06": "icons/m06.png"
+  },
+  "sprites": {
+    "tv01": {
+      "file": "sprites/tv01.png",
+      "frameWidth": 150,
+      "frameHeight": 150,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 12,
+          "fps": 24.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 28,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "skill": {
+          "start": 41,
+          "frames": 16,
+          "fps": 26.7
+        },
+        "death": {
+          "start": 57,
+          "frames": 16,
+          "fps": 21.3
+        },
+        "walkv": {
+          "start": 73,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 85,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "q01": {
+      "file": "sprites/q01.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "b01": {
+      "file": "sprites/b01.webp",
+      "frameWidth": 240,
+      "frameHeight": 198,
+      "charHeight": 108,
+      "footPad": 36,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "skill": {
+          "start": 351,
+          "frames": 15,
+          "fps": 22,
+          "dirs": 8,
+          "mirror": true
+        },
+        "death": {
+          "start": 426,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "b02": {
+      "file": "sprites/b02.webp",
+      "frameWidth": 240,
+      "frameHeight": 198,
+      "charHeight": 108,
+      "footPad": 36,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "skill": {
+          "start": 351,
+          "frames": 15,
+          "fps": 22,
+          "dirs": 8,
+          "mirror": true
+        },
+        "death": {
+          "start": 426,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "b03": {
+      "file": "sprites/b03.webp",
+      "frameWidth": 240,
+      "frameHeight": 198,
+      "charHeight": 108,
+      "footPad": 36,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "b04": {
+      "file": "sprites/b04.webp",
+      "frameWidth": 320,
+      "frameHeight": 264,
+      "charHeight": 144,
+      "footPad": 48,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "fly": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "skill": {
+          "start": 351,
+          "frames": 15,
+          "fps": 22,
+          "dirs": 8,
+          "mirror": true
+        },
+        "death": {
+          "start": 426,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "b04m": {
+      "file": "sprites/b04m.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "hl01": {
+      "file": "sprites/hl01.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "hl02": {
+      "file": "sprites/hl02.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 12,
+          "fps": 24.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 28,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 41,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 54,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 66,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "hl03": {
+      "file": "sprites/hl03.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "hl04": {
+      "file": "sprites/hl04.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "hl05": {
+      "file": "sprites/hl05.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 12,
+          "fps": 24.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 28,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 41,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 54,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 66,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "hl06": {
+      "file": "sprites/hl06.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "fly": {
+          "start": 0,
+          "frames": 18,
+          "fps": 27.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 18,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 31,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 44,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 56,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "hl07": {
+      "file": "sprites/hl07.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 15,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 31,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 44,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 57,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 69,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "hl08": {
+      "file": "sprites/hl08.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "skill": {
+          "start": 47,
+          "frames": 13,
+          "fps": 23.4
+        },
+        "death": {
+          "start": 60,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 73,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 85,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "king_hoalinh": {
+      "file": "sprites/king_hoalinh.png",
+      "frameWidth": 168,
+      "frameHeight": 168,
+      "charHeight": 96,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "attack": {
+          "start": 16,
+          "frames": 13,
+          "fps": 31.2
+        }
+      }
+    },
+    "king_thietve": {
+      "file": "sprites/king_thietve.png",
+      "frameWidth": 168,
+      "frameHeight": 168,
+      "charHeight": 96,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "attack": {
+          "start": 16,
+          "frames": 13,
+          "fps": 31.2
+        }
+      }
+    },
+    "m02": {
+      "file": "sprites/m02.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "m05": {
+      "file": "sprites/m05.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "m07": {
+      "file": "sprites/m07.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "m08": {
+      "file": "sprites/m08.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "m09": {
+      "file": "sprites/m09.webp",
+      "frameWidth": 178,
+      "frameHeight": 147,
+      "charHeight": 80,
+      "footPad": 27,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "skill": {
+          "start": 351,
+          "frames": 15,
+          "fps": 22,
+          "dirs": 8,
+          "mirror": true
+        },
+        "death": {
+          "start": 426,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "m10": {
+      "file": "sprites/m10.webp",
+      "frameWidth": 178,
+      "frameHeight": 147,
+      "charHeight": 80,
+      "footPad": 27,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "fly": {
+          "start": 0,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 144,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 279,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "m11": {
+      "file": "sprites/m11.webp",
+      "frameWidth": 178,
+      "frameHeight": 147,
+      "charHeight": 80,
+      "footPad": 27,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "m12": {
+      "file": "sprites/m12.webp",
+      "frameWidth": 178,
+      "frameHeight": 147,
+      "charHeight": 80,
+      "footPad": 27,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "fly": {
+          "start": 0,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 144,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 279,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q02": {
+      "file": "sprites/q02.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q03": {
+      "file": "sprites/q03.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "fly": {
+          "start": 0,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 144,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 279,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q04": {
+      "file": "sprites/q04.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q05": {
+      "file": "sprites/q05.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q06": {
+      "file": "sprites/q06.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q07": {
+      "file": "sprites/q07.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q08": {
+      "file": "sprites/q08.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q09": {
+      "file": "sprites/q09.webp",
+      "frameWidth": 178,
+      "frameHeight": 147,
+      "charHeight": 80,
+      "footPad": 27,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q10": {
+      "file": "sprites/q10.webp",
+      "frameWidth": 178,
+      "frameHeight": 147,
+      "charHeight": 80,
+      "footPad": 27,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q11": {
+      "file": "sprites/q11.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "fly": {
+          "start": 0,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 144,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 279,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q12": {
+      "file": "sprites/q12.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q13": {
+      "file": "sprites/q13.webp",
+      "frameWidth": 178,
+      "frameHeight": 147,
+      "charHeight": 80,
+      "footPad": 27,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "skill": {
+          "start": 351,
+          "frames": 15,
+          "fps": 22,
+          "dirs": 8,
+          "mirror": true
+        },
+        "death": {
+          "start": 426,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q14": {
+      "file": "sprites/q14.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q15": {
+      "file": "sprites/q15.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "q16": {
+      "file": "sprites/q16.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "tv02": {
+      "file": "sprites/tv02.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "tv03": {
+      "file": "sprites/tv03.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "tv04": {
+      "file": "sprites/tv04.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "skill": {
+          "start": 47,
+          "frames": 13,
+          "fps": 23.4
+        },
+        "death": {
+          "start": 60,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 73,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 85,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "tv05": {
+      "file": "sprites/tv05.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "tv06": {
+      "file": "sprites/tv06.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "tv07": {
+      "file": "sprites/tv07.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "tv08": {
+      "file": "sprites/tv08.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "skill": {
+          "start": 47,
+          "frames": 13,
+          "fps": 23.4
+        },
+        "death": {
+          "start": 60,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 73,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 85,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "m01": {
+      "file": "sprites/m01.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "m03": {
+      "file": "sprites/m03.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "m04": {
+      "file": "sprites/m04.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "fly": {
+          "start": 0,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 144,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 279,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "m06": {
+      "file": "sprites/m06.webp",
+      "frameWidth": 160,
+      "frameHeight": 132,
+      "charHeight": 72,
+      "footPad": 24,
+      "pixel": false,
+      "packed": true,
+      "lazy": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "fps": 6,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "walk": {
+          "start": 72,
+          "frames": 16,
+          "fps": 24,
+          "dirs": 16,
+          "mirror": true,
+          "loop": true
+        },
+        "attack": {
+          "start": 216,
+          "frames": 15,
+          "fps": 30,
+          "dirs": 16,
+          "mirror": true
+        },
+        "death": {
+          "start": 351,
+          "frames": 15,
+          "fps": 20,
+          "dirs": 8,
+          "mirror": true
+        }
+      }
+    },
+    "rt01": {
+      "file": "sprites/rt01.png",
+      "frameWidth": 94,
+      "frameHeight": 94,
+      "charHeight": 54,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 12,
+          "fps": 24.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 28,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 41,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 54,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 66,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "rt02": {
+      "file": "sprites/rt02.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 12,
+          "fps": 24.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 28,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 41,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 54,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 66,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "rt03": {
+      "file": "sprites/rt03.png",
+      "frameWidth": 98,
+      "frameHeight": 98,
+      "charHeight": 56,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "fly": {
+          "start": 0,
+          "frames": 18,
+          "fps": 27.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 18,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "skill": {
+          "start": 31,
+          "frames": 13,
+          "fps": 23.4
+        },
+        "death": {
+          "start": 44,
+          "frames": 7,
+          "fps": 18.7
+        },
+        "walkv": {
+          "start": 51,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 63,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "rt04": {
+      "file": "sprites/rt04.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "rt05": {
+      "file": "sprites/rt05.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "skill": {
+          "start": 47,
+          "frames": 13,
+          "fps": 23.4
+        },
+        "death": {
+          "start": 60,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 73,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 85,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "rt06": {
+      "file": "sprites/rt06.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "rt07": {
+      "file": "sprites/rt07.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 15,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 31,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 44,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 57,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 69,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "rt08": {
+      "file": "sprites/rt08.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "skill": {
+          "start": 47,
+          "frames": 13,
+          "fps": 23.4
+        },
+        "death": {
+          "start": 60,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 73,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 85,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "linhlang": {
+      "file": "sprites/linhlang.png",
+      "frameWidth": 102,
+      "frameHeight": 102,
+      "charHeight": 58,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 12,
+          "fps": 24.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 28,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 41,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 54,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "king_rungtham": {
+      "file": "sprites/king_rungtham.png",
+      "frameWidth": 168,
+      "frameHeight": 168,
+      "charHeight": 96,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "attack": {
+          "start": 16,
+          "frames": 13,
+          "fps": 31.2
+        }
+      }
+    },
+    "aa01": {
+      "file": "sprites/aa01.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "aa02": {
+      "file": "sprites/aa02.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "fly": {
+          "start": 0,
+          "frames": 12,
+          "fps": 27.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 12,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 25,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 38,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 50,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "aa03": {
+      "file": "sprites/aa03.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 12,
+          "fps": 24.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 28,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 41,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 54,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 66,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "aa04": {
+      "file": "sprites/aa04.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "aa05": {
+      "file": "sprites/aa05.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 12,
+          "fps": 24.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 28,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 41,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 54,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 66,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "aa06": {
+      "file": "sprites/aa06.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "aa07": {
+      "file": "sprites/aa07.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 18,
+          "fps": 30.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 34,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "death": {
+          "start": 47,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 60,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 72,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "aa08": {
+      "file": "sprites/aa08.png",
+      "frameWidth": 112,
+      "frameHeight": 112,
+      "charHeight": 64,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "start": 16,
+          "frames": 12,
+          "fps": 24.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 28,
+          "frames": 13,
+          "fps": 31.2
+        },
+        "skill": {
+          "start": 41,
+          "frames": 13,
+          "fps": 23.4
+        },
+        "death": {
+          "start": 54,
+          "frames": 13,
+          "fps": 20.8
+        },
+        "walkv": {
+          "start": 67,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        },
+        "walkf": {
+          "start": 79,
+          "frames": 12,
+          "fps": 20.0,
+          "loop": true
+        }
+      }
+    },
+    "king_amanh": {
+      "file": "sprites/king_amanh.png",
+      "frameWidth": 168,
+      "frameHeight": 168,
+      "charHeight": 96,
+      "pixel": false,
+      "packed": true,
+      "anims": {
+        "idle": {
+          "start": 0,
+          "frames": 16,
+          "fps": 10,
+          "loop": true
+        },
+        "attack": {
+          "start": 16,
+          "frames": 13,
+          "fps": 31.2
+        }
+      }
+    }
+  },
+  "fx": {
+    "rift": {
+      "file": "fx/rift.png",
+      "frameWidth": 448,
+      "frameHeight": 288,
+      "frames": 12,
+      "fps": 12
+    },
+    "wisp": {
+      "file": "fx/wisp.png",
+      "frameWidth": 96,
+      "frameHeight": 136,
+      "frames": 8,
+      "fps": 10
+    },
+    "crystal": {
+      "file": "fx/crystal.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frames": 1,
+      "fps": 0
+    },
+    "glow": {
+      "file": "fx/glow.png",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frames": 1,
+      "fps": 0
+    },
+    "p_arrow": {
+      "file": "fx/p_arrow.png",
+      "frameWidth": 96,
+      "frameHeight": 42,
+      "frames": 4,
+      "fps": 14
+    },
+    "p_bolt": {
+      "file": "fx/p_bolt.png",
+      "frameWidth": 96,
+      "frameHeight": 42,
+      "frames": 4,
+      "fps": 14
+    },
+    "p_firearrow": {
+      "file": "fx/p_firearrow.png",
+      "frameWidth": 96,
+      "frameHeight": 42,
+      "frames": 4,
+      "fps": 14
+    },
+    "p_fire": {
+      "file": "fx/p_fire.png",
+      "frameWidth": 96,
+      "frameHeight": 48,
+      "frames": 4,
+      "fps": 14
+    },
+    "p_fireball": {
+      "file": "fx/p_fireball.png",
+      "frameWidth": 120,
+      "frameHeight": 60,
+      "frames": 4,
+      "fps": 14
+    },
+    "p_cannon": {
+      "file": "fx/p_cannon.png",
+      "frameWidth": 96,
+      "frameHeight": 48,
+      "frames": 4,
+      "fps": 14
+    },
+    "p_magic": {
+      "file": "fx/p_magic.png",
+      "frameWidth": 96,
+      "frameHeight": 48,
+      "frames": 4,
+      "fps": 14
+    },
+    "p_ghost": {
+      "file": "fx/p_ghost.png",
+      "frameWidth": 102,
+      "frameHeight": 54,
+      "frames": 4,
+      "fps": 14
+    },
+    "p_leaf": {
+      "file": "fx/p_leaf.png",
+      "frameWidth": 96,
+      "frameHeight": 42,
+      "frames": 4,
+      "fps": 12
+    },
+    "p_dark": {
+      "file": "fx/p_dark.png",
+      "frameWidth": 96,
+      "frameHeight": 48,
+      "frames": 4,
+      "fps": 14
+    },
+    "p_ice": {
+      "file": "fx/p_ice.png",
+      "frameWidth": 96,
+      "frameHeight": 42,
+      "frames": 4,
+      "fps": 14
+    },
+    "p_poison": {
+      "file": "fx/p_poison.png",
+      "frameWidth": 96,
+      "frameHeight": 48,
+      "frames": 4,
+      "fps": 14
+    },
+    "p_heal": {
+      "file": "fx/p_heal.png",
+      "frameWidth": 84,
+      "frameHeight": 42,
+      "frames": 4,
+      "fps": 14
+    },
+    "p_lightning": {
+      "file": "fx/p_lightning.png",
+      "frameWidth": 96,
+      "frameHeight": 48,
+      "frames": 4,
+      "fps": 20
+    },
+    "p_castle": {
+      "file": "fx/p_castle.png",
+      "frameWidth": 78,
+      "frameHeight": 78,
+      "frames": 4,
+      "fps": 14
+    },
+    "b_fire": {
+      "file": "fx/b_fire.png",
+      "frameWidth": 144,
+      "frameHeight": 144,
+      "frames": 7,
+      "fps": 18,
+      "once": true
+    },
+    "b_gold": {
+      "file": "fx/b_gold.png",
+      "frameWidth": 144,
+      "frameHeight": 144,
+      "frames": 7,
+      "fps": 18,
+      "once": true
+    },
+    "b_blue": {
+      "file": "fx/b_blue.png",
+      "frameWidth": 144,
+      "frameHeight": 144,
+      "frames": 7,
+      "fps": 18,
+      "once": true
+    },
+    "b_dark": {
+      "file": "fx/b_dark.png",
+      "frameWidth": 144,
+      "frameHeight": 144,
+      "frames": 7,
+      "fps": 18,
+      "once": true
+    },
+    "b_poison": {
+      "file": "fx/b_poison.png",
+      "frameWidth": 144,
+      "frameHeight": 144,
+      "frames": 7,
+      "fps": 18,
+      "once": true
+    },
+    "b_ice": {
+      "file": "fx/b_ice.png",
+      "frameWidth": 144,
+      "frameHeight": 144,
+      "frames": 7,
+      "fps": 18,
+      "once": true
+    },
+    "b_leaf": {
+      "file": "fx/b_leaf.png",
+      "frameWidth": 144,
+      "frameHeight": 144,
+      "frames": 7,
+      "fps": 18,
+      "once": true
+    },
+    "b_ghost": {
+      "file": "fx/b_ghost.png",
+      "frameWidth": 144,
+      "frameHeight": 144,
+      "frames": 7,
+      "fps": 18,
+      "once": true
+    },
+    "b_dust": {
+      "file": "fx/b_dust.png",
+      "frameWidth": 144,
+      "frameHeight": 144,
+      "frames": 7,
+      "fps": 18,
+      "once": true
+    },
+    "wave": {
+      "file": "fx/wave.png",
+      "frameWidth": 288,
+      "frameHeight": 288,
+      "frames": 8,
+      "fps": 18,
+      "once": true
+    },
+    "glyph": {
+      "file": "fx/glyph.png",
+      "frameWidth": 288,
+      "frameHeight": 288,
+      "frames": 1,
+      "fps": 0,
+      "once": true
+    },
+    "pillar": {
+      "file": "fx/pillar.png",
+      "frameWidth": 132,
+      "frameHeight": 252,
+      "frames": 9,
+      "fps": 14,
+      "once": true
+    },
+    "slash": {
+      "file": "fx/slash.png",
+      "frameWidth": 180,
+      "frameHeight": 180,
+      "frames": 5,
+      "fps": 22,
+      "once": true
+    },
+    "spark": {
+      "file": "fx/spark.png",
+      "frameWidth": 90,
+      "frameHeight": 90,
+      "frames": 4,
+      "fps": 20,
+      "once": true
+    },
+    "strike": {
+      "file": "fx/strike.png",
+      "frameWidth": 120,
+      "frameHeight": 330,
+      "frames": 5,
+      "fps": 18,
+      "once": true
+    },
+    "s_burn": {
+      "file": "fx/s_burn.png",
+      "frameWidth": 48,
+      "frameHeight": 60,
+      "frames": 6,
+      "fps": 11
+    },
+    "s_poison": {
+      "file": "fx/s_poison.png",
+      "frameWidth": 66,
+      "frameHeight": 60,
+      "frames": 8,
+      "fps": 9
+    },
+    "s_stun": {
+      "file": "fx/s_stun.png",
+      "frameWidth": 90,
+      "frameHeight": 39,
+      "frames": 8,
+      "fps": 10
+    },
+    "s_slow": {
+      "file": "fx/s_slow.png",
+      "frameWidth": 90,
+      "frameHeight": 36,
+      "frames": 4,
+      "fps": 5
+    },
+    "s_icons": {
+      "file": "fx/s_icons.png",
+      "frameWidth": 27,
+      "frameHeight": 27,
+      "frames": 3,
+      "fps": 0
+    },
+    "healing": {
+      "file": "fx/healing.png",
+      "frameWidth": 102,
+      "frameHeight": 132,
+      "frames": 9,
+      "fps": 14,
+      "once": true
+    },
+    "sc_rabbit": {
+      "file": "fx/sc_rabbit.png",
+      "frameWidth": 54,
+      "frameHeight": 45,
+      "frames": 4,
+      "fps": 0
+    },
+    "sc_hare": {
+      "file": "fx/sc_hare.png",
+      "frameWidth": 54,
+      "frameHeight": 45,
+      "frames": 4,
+      "fps": 0
+    },
+    "sc_butterfly": {
+      "file": "fx/sc_butterfly.png",
+      "frameWidth": 45,
+      "frameHeight": 39,
+      "frames": 6,
+      "fps": 0
+    },
+    "sc_crane": {
+      "file": "fx/sc_crane.png",
+      "frameWidth": 138,
+      "frameHeight": 114,
+      "frames": 8,
+      "fps": 0
+    },
+    "sc_crow": {
+      "file": "fx/sc_crow.png",
+      "frameWidth": 66,
+      "frameHeight": 54,
+      "frames": 6,
+      "fps": 0
+    },
+    "sc_grass": {
+      "file": "fx/sc_grass.png",
+      "frameWidth": 54,
+      "frameHeight": 45,
+      "frames": 6,
+      "fps": 6
+    },
+    "sc_flower1": {
+      "file": "fx/sc_flower1.png",
+      "frameWidth": 54,
+      "frameHeight": 45,
+      "frames": 6,
+      "fps": 6
+    },
+    "sc_flower2": {
+      "file": "fx/sc_flower2.png",
+      "frameWidth": 54,
+      "frameHeight": 45,
+      "frames": 6,
+      "fps": 6
+    },
+    "sc_flag": {
+      "file": "fx/sc_flag.png",
+      "frameWidth": 78,
+      "frameHeight": 102,
+      "frames": 8,
+      "fps": 9
+    },
+    "sc_cloud": {
+      "file": "fx/sc_cloud.png",
+      "frameWidth": 450,
+      "frameHeight": 240,
+      "frames": 1,
+      "fps": 0
+    },
+    "sc_bits": {
+      "file": "fx/sc_bits.png",
+      "frameWidth": 24,
+      "frameHeight": 48,
+      "frames": 7,
+      "fps": 0
+    },
+    "sc_ripple": {
+      "file": "fx/sc_ripple.png",
+      "frameWidth": 48,
+      "frameHeight": 24,
+      "frames": 4,
+      "fps": 14
+    }
+  }
+}
